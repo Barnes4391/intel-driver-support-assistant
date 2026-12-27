@@ -62,3 +62,4 @@ Turn on automatic driver detection from day one, but leave one-click installatio
 Intel and Intel Driver Support Assistant are trademarks of Intel Corporation. This page is an independent write-up and is not an official Intel product page. Driver availability and behavior depend on your hardware and Windows build.
 
 <!-- m:188b70f4e6 -->
+
